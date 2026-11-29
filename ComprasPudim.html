@@ -1,0 +1,599 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pudim</title>
+
+    <link rel="stylesheet" href="style.css">
+
+<style>
+
+/* PÁGINA DE MILKSHAKE */
+
+body {
+    margin: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 248, 238, 0.35),
+            rgba(255, 248, 238, 0.35)
+        ),
+        url("img/FundoRosa.jpeg");
+
+    background-repeat: repeat;
+    background-size: 350px;
+    background-attachment: fixed;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #ffd1d1;
+
+    width: 100%;
+    min-height: 85px;
+
+    padding: 5px 25px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+header a {
+    color: #603d23;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header a:hover {
+    color: #a9504d;
+}
+
+/* ÁREA PRINCIPAL */
+
+.produtoMilkshake {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    max-width: 1250px;
+    width: 90%;
+    min-height: 600px;
+
+    margin: auto;
+    padding: 35px 20px;
+
+    box-sizing: border-box;
+
+    background-color: #fff6f0;
+}
+
+/* IMAGEM */
+
+.imagemMilkshake {
+    width: 270px;
+    height: 402px;
+
+    background-color: #f0d8c4;
+    border-radius: 19px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.imagemMilkshake img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 19px;
+}
+
+/* INFORMAÇÕES */
+
+.informacoesMilkshake {
+    flex: 1;
+    padding: 10px;
+}
+
+.tituloMilkshake {
+    color: #a9504d;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.informacoesMilkshake > p {
+    font-size: 17px;
+    margin-top: 10px;
+    color: #603d23;
+    line-height: 1.5;
+}
+
+/* INGREDIENTES E QUANTIDADE */
+
+.tituloSabores {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+    margin-top: 45px;
+    margin-bottom: 20px;
+}
+
+.areaQuantidade {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 100px;
+    flex-shrink: 0;
+}
+
+.SaboresEncomendas {
+    color: #a9504d;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin: 0;
+}
+
+
+
+.areaQuantidade > span {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* CONTADOR */
+
+.contador {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #e9a09b;
+    border: 1px solid #bd7770;
+    border-radius: 20px;
+
+    overflow: hidden;
+    height: 27px;
+}
+
+.contador button {
+    background: none;
+    border: none;
+    color: #603d23;
+
+    width: 27px;
+    height: 27px;
+
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#quantidade {
+    font-size: 15px;
+    min-width: 22px;
+    text-align: center;
+}
+
+/* OPÇÕES DE INGREDIENTES */
+
+.opcoesSabores {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.opcao {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    height: 45px;
+}
+
+.opcao img {
+    width: 48px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.botaoSabor {
+    width: 165px;
+    height: 32px;
+
+    border: 1px solid #bd896d;
+    border-radius: 20px;
+
+    background-color: #d9b49a;
+    color: #805b42;
+
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botaoSabor:hover {
+    background-color: #c18d70;
+}
+
+.botaoSabor.selecionado {
+    background-color: #a66a43;
+    color: white;
+    border-color: #80502f;
+    font-weight: bold;
+}
+
+/* ÁREA DE COMPRA */
+
+.areaCompra {
+    background-color: #ffd6d6;
+
+    width: 230px;
+    height: 55px;
+
+    margin-top: 30px;
+    margin-left: 0;
+
+    padding: 8px 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+}
+
+/* BOTÃO COMPRAR */
+
+#comprar {
+    width: auto;
+    height: 32px;
+
+    margin-left: 0;
+
+    padding: 5px 15px;
+
+    background-color: #d8ae91;
+    color: #603d23;
+
+    border: 1px solid #a85d5d;
+    border-radius: 25px;
+
+    font-size: 14px;
+    font-family: Georgia, serif;
+
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+#comprar:hover {
+    background-color: #a66a43;
+    color: white;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #ffd1d1;
+
+    min-height: 75px;
+    padding: 8px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 18px;
+    box-sizing: border-box;
+}
+
+footer a img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.logoRosa {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 750px) {
+
+    header {
+        padding: 5px 10px;
+        gap: 10px;
+    }
+
+    header a {
+        font-size: 16px;
+    }
+
+    .logo {
+        width: 55px;
+        height: 55px;
+    }
+
+    .produtoMilkshake {
+        width: 95%;
+        min-height: auto;
+        gap: 15px;
+        padding: 25px 10px;
+    }
+
+    .imagemMilkshake {
+        width: 130px;
+        height: 210px;
+    }
+
+    .tituloMilkshake {
+        font-size: 21px;
+    }
+
+    .informacoesMilkshake > p {
+        font-size: 13px;
+    }
+
+    .tituloSabores {
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 25px;
+    }
+
+    .SaboresEncomendas {
+        font-size: 21px;
+    }
+
+    .areaQuantidade > span {
+        font-size: 10px;
+    }
+
+    .botaoSabor {
+        width: 125px;
+        font-size: 12px;
+    }
+
+    .areaCompra {
+        width: 230px;
+        max-width: 100%;
+    }
+
+    footer {
+        gap: 10px;
+        padding: 8px 10px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .produtoMilkshake {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .imagemMilkshake {
+        width: 200px;
+        height: 250px;
+    }
+
+    .informacoesMilkshake {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+
+.decoracaoMilkshake {
+    position: relative;
+    right: 40%;
+    top: 90px;
+    margin-left: 600px;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.5;
+}
+
+.decoracaoMilkshake img {
+    width: 270px;
+    height: auto;
+    object-fit: contain;
+;
+}
+
+</style>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header>
+
+        <img src="img/Logo Rosa-Coffeet Pin.png"
+        alt="Coffeet Pink Logo"
+        class="logo">
+
+        <a href="index.html">Home</a>
+
+        <a href="Sobre.html">Sobre</a>
+
+        <a href="Cardapios.html">Cardápios</a>
+
+    </header>
+
+
+    <!-- PRODUTO -->
+
+    <main class="produtoMilkshake">
+
+        <!-- IMAGEM DO MILKSHAKE -->
+
+        <div class="imagemMilkshake">
+
+            <img src="img/pudim2.png"
+            alt="Pudim">
+
+        </div>
+
+
+        <!-- INFORMAÇÕES -->
+
+        <div class="informacoesMilkshake">
+
+            <h1 class="tituloMilkshake">
+               Pudim Tradicional
+            </h1>
+
+            <p>
+               tradicional pudim de leite condensado é uma sobremesa clássica,<br>
+                com textura cremosa, sabor suave e uma deliciosa cobertura de calda de caramelo. Uma combinação irresistível que deixa qualquer momento ainda mais especial!.
+            </p>
+
+
+            <!-- INGREDIENTES E QUANTIDADE -->
+
+            <div class="tituloSabores">
+
+                <h1 class="SaboresEncomendas">
+                    Ingredientes
+                </h1>
+
+                <div class="areaQuantidade">
+
+                    <span>QUANTIDADE:</span>
+
+                    <div class="contador">
+
+                        <button type="button" id="diminuir">-</button>
+
+                        <span id="quantidade">1</span>
+
+                        <button type="button" id="aumentar">+</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- OPÇÕES DE INGREDIENTES -->
+
+            <div class="opcoesSabores">
+
+                <div class="opcao">
+
+                    <img src="img/morango.png"
+                    alt="Morango">
+
+                    <button type="button"
+                    class="botaoSabor selecionado"
+                    data-sabor="Morango">
+
+                         Morango
+
+                    </button>
+
+                </div>
+
+
+                <div class="opcao">
+
+                    <img src="img/nozes.png"
+                    alt="Nozes">
+
+                    <button type="button"
+                    class="botaoSabor"
+                    data-sabor="Nozes">
+
+                        Nozes
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ÁREA DE COMPRA -->
+
+            <div class="areaCompra">
+
+                <button type="button" id="comprar">
+                    Compre Agora
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="decoracaoMilkshake">
+    <img src="img/morangoEnfeite.png" alt="Cookie decorativo">
+</div>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <a href="https://www.facebook.com/?locale=pt_BR"
+        class="facebook">
+
+            <img src="img/communication.png"
+            alt="Facebook">
+
+        </a>
+
+
+        <a href="https://www.instagram.com/"
+        class="instagram">
+
+            <img src="img/instagram.png"
+            alt="Instagram">
+
+        </a>
+
+
+        <a href="https://www.tiktok.com/pt-BR/"
+        class="tiktok">
+
+            <img src="img/tiktok.png"
+            alt="TikTok">
+
+        </a>
+
+
+        <img class="logoRosa"
+        src="img/Logo Rosa-Coffeet Pin.png"
+        alt="Logo Coffeet">
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="ComprasMilkshakeMorango .js"></script>
+
+</body>
+</html>

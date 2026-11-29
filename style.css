@@ -1,0 +1,923 @@
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One+SC&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap');
+
+header {
+   background-color: #ffd1d1;
+
+    width: 100%;
+    min-height: 85px;
+
+    padding: 5px 25px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: #603d23;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header a:hover {
+    color: #a9504d;
+}
+
+.grifado2 {
+    background-color: #fff6f0;
+    width: 600px;
+    height: 300px;
+   padding-top: -30px;
+   padding-left: 20px;
+    margin-top: -20px;
+    margin-left: 55px;
+    font-size: 20px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     display: flex;
+    gap: 10px;
+    
+}
+
+.grifado {
+    background-color: #fff8f8;
+    width: 400px;
+    height: 110px;
+   padding-top: 30px;
+   padding-left: 20px;
+    margin-top: 20px;
+    margin-left: 55px;
+    font-size: 30px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+     display: flex;
+    gap: 20px;
+}
+
+.fotoSlide2 {
+    
+    width: 250px;
+    margin-top: 80px;
+    margin-left: -120px;
+}
+
+.fotoSlide3 {
+    
+    width: 450px;
+    margin-top: 10px;
+    margin-left: 220px;
+}
+
+.titulo1 {
+    background-color: #D2AA8C;
+    width: 800px;
+    height: 90px;
+   padding-left: 10px;
+    margin-top: 60px;
+    margin-left: 55px;
+    font-size: 30px;
+    border-radius: 20px;
+    color: black;
+  font-size: 60px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  -webkit-text-stroke: 2px #fff0ed;
+}
+
+.segundo-main {
+    background-color:#FFF1E8;
+     min-height: 600px;
+     width: 900;
+}
+
+input {
+    
+     width: 800px;
+    height: 40px;
+    margin-left: 55px;
+    border-color: #E38F8F;
+}
+
+.mensagem {
+height: 150px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #FFD1D1;
+    z-index: 9999;
+}
+
+
+input, textarea {
+    border: 1px solid #E38F8F;
+}
+
+input:focus, textarea:focus {
+    border: 2px solid #d18b62;
+    outline: none;
+}
+
+button {
+
+    width: 180px;
+    height: 40px;
+    background-color: #d8ae91;
+    border: 2px solid #a85d5d;
+    border-radius: 25px;
+    font-size: 18px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+.botao {
+    background-color: #ffd6d6;
+    padding: 12px;
+    text-align: center;
+    width: 200px;
+    margin-left: 1190px;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 25px;
+    padding-right: 35px;
+}
+
+/* Ícones das redes sociais */
+.facebook,
+.instagram,
+.tiktok {
+    margin: 0;
+    width: auto;
+}
+
+.facebook img,
+.instagram img,
+.tiktok img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    display: block;
+}
+
+.facebook,
+.instagram,
+.tiktok {
+    margin: 0;
+    width: auto;
+}
+
+
+/* Logo Coffeet Pink */
+.logoRosa {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin: 0;
+    position: static;
+}
+.headerMarrom {
+    background-color: #D2AA8C;
+    header a {
+    color: #603d23;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header a:hover {
+    color: #904a19;
+}
+
+}
+
+footer.footerMarrom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 76px;
+    
+    box-sizing: border-box;
+
+    background-color: #d6ad91;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 30px;
+
+    z-index: 9999;
+}
+
+footer.footerMarrom .facebook img,
+footer.footerMarrom .tiktok img,
+footer.footerMarrom .instagram img,
+footer.footerMarrom .facebookMarrom img,
+footer.footerMarrom .tiktokMarrom img,
+footer.footerMarrom .instagramMarrom img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    display: block;
+}
+
+footer.footerMarrom .logoRosa {
+    justify-content: flex-end;
+    padding-right: 5px;
+    gap: 30px;
+}
+
+/* ÁREA VISÍVEL */
+
+.banners {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border: 2px solid #bd7950;
+}
+
+/* FAIXA QUE SE MOVIMENTA */
+
+.faixaBanners {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+/* CADA PÁGINA */
+
+.paginaBanner {
+    min-width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 28% 27% 27% 18%;
+    gap: 2px;
+    box-sizing: border-box;
+}
+
+.banner {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* SETAS */
+
+.setaBanner {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 38px;
+    height: 38px;
+    border: none;
+    background-color: #fff7f3;
+    color: #38271e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.esquerda {
+    left: 25px;
+}
+
+.direita {
+    right: 25px;
+}
+
+/* SETAS DESATIVADAS */
+
+.setaBanner:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+/* INDICADORES */
+
+.indicadoresBanner {
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.indicadoresBanner span {
+    width: 35px;
+    height: 6px;
+    background-color: #986747;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.indicadoresBanner span.ativo {
+    background-color: #d49b72;
+}
+
+
+/* CABEÇALHO */
+
+.headerMarrom {
+    background-color: #D2AA8C;
+    height: 100px;
+    padding: 10px 25px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.headerMarrom a {
+    color: #59301f;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+/* FUNDO */
+
+.paginaCardapio {
+    background-image: url("img/Coffeet.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 750px;
+    padding: 30px;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap');
+
+/* PRODUTOS */
+
+.listaProdutos {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+.produto {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    width: 92%;
+    height: 100px;
+    padding: 8px;
+    border-radius: 8px;
+    gap: 15px;
+    box-sizing: border-box;
+}
+/* IMAGEM REDONDA */
+
+.produto img {
+    border-radius: 50%;
+}
+
+/* INFORMAÇÕES */
+
+.informacoes {
+    width: 100%;
+}
+
+/* CATEGORIA */
+
+.categoria {
+    background-color: #f5c5c5;
+    color: #ffffff;
+    padding: 5px;
+    font-size: 29px;
+     font-family:monospace;
+     font-weight: 700;
+     -webkit-text-stroke: 0.5px black;
+        font-family: 'Lilita One', cursive;
+    
+}
+
+/* DESCRIÇÃO */
+
+.descricao {
+    background-color: #c99065;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px;
+       font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+     font-size: 34px;
+        border-radius: 27px;
+ 
+    
+}
+
+
+.descricao p {
+    background-color: #FFE6E6;
+    color: black;
+    padding: 5px;
+ font-family: "Times New Roman", serif;
+    font-weight: normal;
+}
+
+
+/* RODAPÉ */
+
+.footerMarrom {
+    background-color: #d6ad91;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.logoRosa {
+    width: 50px;
+}
+
+.Salgado {
+    margin-left: 195px;
+}
+
+.listaProdutos2 {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.produto2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* IMAGEM REDONDA */
+
+.produto2 img {
+    border-radius: 50%;
+}
+
+/* INFORMAÇÕES */
+
+.informacoes2 {
+    width: 100%;
+}
+
+/* CATEGORIA */
+
+.categoria {
+    background-color: #f5c5c5;
+    color: #59301f;
+    padding: 5px;
+    font-size: 29px;
+     font-family: 'Bowlby One SC', sans-serif;
+    color: white;
+    -webkit-text-stroke: 1px #59301f;
+    paint-order: stroke fill;
+    border-radius: 15px;
+  
+}
+
+/* DESCRIÇÃO */
+
+.descricao2 {
+    background-color: #c99065;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 700;
+    font-size: 34px;
+     border-radius: 18px;
+ 
+}
+
+.descricao2 p {
+ 
+    color: black;
+    padding: 5px;
+     font-family: "Times New Roman", serif;
+    font-weight: normal;
+     background-color: #FFE6E6;
+}
+
+.Milkshake {
+    margin-left: 15px;
+}
+
+
+
+
+/* CARROSSEL */
+
+.doces-carousel {
+    width: 100%;
+    max-width: 100%;
+    margin: -200px auto;
+    padding: 4px 2px;
+    box-sizing: border-box;
+}
+
+.carrosselBanners {
+    width: 100%;
+    height: 300px;
+    background-color: #fff0ef;
+    position: relative;
+    padding: 200px 2px 25px;
+    box-sizing: border-box;
+    
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    margin-bottom: 30px;
+
+}
+
+
+.carousel-container {
+    width: 100%;
+    height: clamp(300px, 38vw, 550px);
+    position: relative;
+
+    display: grid;
+    grid-template-columns: 3.5fr 0.8fr;
+
+    border: 2px solid #c58b68;
+    box-sizing: border-box;
+}
+
+/* BANNERS QUE SE MOVIMENTAM */
+
+.carousel-viewport {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.carousel-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 700ms ease-in-out;
+}
+
+.carousel-page {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    overflow: hidden;
+}
+
+.carousel-banner {
+    height: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border-right: 1px solid #d6a17f;
+    margin-top: 5000000000;
+}
+
+.carousel-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* RECHEIOS MENORES E FIXOS */
+
+.carousel-recheios {
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 2px;
+    height: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.carousel-recheios img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    display: block;
+}
+
+/* SETAS */
+
+.carousel-btn {
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 42px;
+    height: 52px;
+
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 250, 245, 0.85);
+    color: #70452f;
+
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.carousel-prev {
+    left: 5px;
+}
+
+.carousel-next {
+    left: calc(81.38% - 42px);
+}
+
+/* MARCADORES */
+
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.carousel-indicators button {
+    width: 35px;
+    height: 5px;
+    border: none;
+    border-radius: 10px;
+    background: #9B643A;
+    cursor: pointer;
+}
+
+.carousel-indicators button.active {
+    width: 42px;
+    background: #D09C74;
+}
+
+/* CELULAR */
+
+@media (max-width: 768px) {
+    .carousel-container {
+        height: 300px;
+    }
+
+    .carousel-btn {
+        width: 32px;
+        height: 42px;
+        font-size: 17px;
+    }
+
+    .carousel-next {
+        left: calc(81.38% - 32px);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Oswald:wght@300;400&display=swap');
+/* encomendas */
+
+.card-doce {
+    width: 280px;
+    padding: 12px;
+    background-color: #e99a9d;
+    border-radius: 15px;
+    text-align: center;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 2;
+
+}
+
+.card-doce img {
+    width: 100%;
+    height: 208px;
+    object-fit: cover;
+    border-radius: 18px;
+    display: block;
+}
+
+.passion-one-regular {
+  font-family: "Passion One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.passion-one-bold {
+  font-family: "Passion One", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.passion-one-black {
+  font-family: "Passion One", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+.card-doce h3 {
+    position: relative;
+    top: 15px;
+    background-color: #d69a83;
+    color: white;
+    font-size: 13px;
+    margin: 10px 0 18px;
+    border-radius: 11px;
+    text-transform: uppercase;
+    padding: 10px;
+    font-family: 'Lilita One', cursive;
+}
+
+.card-doce p {
+    background-color: #713c2c;
+    color: white;
+    font-size: 14px;
+    margin: 0;
+    padding: 15px;
+    border-radius: 5px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 300;
+}
+
+.container-cartoes {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 35px;
+    width: 100%;
+}
+
+.card-doce {
+    flex: 0 0 180px;
+      margin-top: 110px;
+}
+
+.titulo-encomendas {
+    display: block;
+    position: relative;
+    top: 0;
+    z-index: 10;
+
+    width: 20%;
+    margin: 120px auto;
+    padding: 10px 0px;
+
+    background-color: #D2AA8C;
+    border-radius: 15px;
+    transform: translateY(135px);
+    text-align: center;
+    color: #000000;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    -webkit-text-stroke: 0.5px #FFE6E6;
+}
+
+
+body {
+    margin: 0;
+    background-color: #FFEFEF;
+}
+
+
+header {
+    background-color: #ffd1d1;
+}
+
+
+.carrosselBanners {
+    background-color: #fff1f0;
+    width: 100%;
+}
+
+.container-cartoes {
+    background-color: #FFD1D1;
+    width: 100%;
+    margin-top: -60px;
+}
+
+.titulo-encomendas {
+    background-color: #D2AA8C;
+}
+
+.titulo-Compras {
+    display: block;
+    position: relative;
+    z-index: 10;
+    width: 20%;
+    margin: 25px auto;
+    padding: 10px 0;
+    background-color: #D2AA8C;
+    border-radius: 15px;
+    transform: translateY(-20px);
+    text-align: center;
+    color: #000000;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    -webkit-text-stroke: 0.5px #FFE6E6;
+}
+
+.Compras {
+    background-color: #FFE6E6;
+    width: 100%;
+    padding: 30px 0;
+    margin-top: 60px;
+}
+
+.lista-produtos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.produtoCardapio {
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    width: 85%;
+    min-height: 95px;
+    padding: 5px;
+    border-radius: 12px;
+    gap: 15px;
+    box-sizing: border-box;
+}
+
+.produto img {
+    width: 95px;
+    height: 85px;
+    object-fit: contain;
+    background-color: #eeeeee;
+    border-radius: 5px;
+}
+
+.produto-info {
+    flex: 1;
+}
+
+.produto-info h3 {
+    color: #C88B5E;
+    font-family: 'Passion One', cursive;
+    font-size: 25px;
+    margin: 0;
+}
+
+.produto-info p {
+    color: black;
+    font-family: 'Raleway', sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+.preco {
+    background-color: #FFD1D1;
+    color: #713C2C;
+    font-family: 'Passion One', cursive;
+    font-size: 25px;
+    padding: 3px 12px;
+    margin-right: 30px;
+    white-space: nowrap;
+}
+
+a {
+    text-decoration: none;
+}
+

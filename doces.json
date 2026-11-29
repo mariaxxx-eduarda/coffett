@@ -1,0 +1,64 @@
+
+[
+    {
+        
+        "src": "img/bolo.png",
+        "imagem": ""
+    },
+    {
+        "src": "",
+        "imagem": "anuncio2-Coffeet.jpg"
+    },
+    {
+        "nome": "Bolo de morango",
+        "imagem": "anuncio3-Coffeet.jpg"
+    },
+    {
+        "nome": "Torta de chocolate",
+        "imagem": "anuncio4-Coffeet Pink.jpg"
+    },
+    {
+        "nome": "Milkshake",
+        "imagem": "anuncio5-Coffeet Pink.jpg"
+    },
+    {
+        "nome": "Bolo de chocolate",
+        "imagem": "anuncio6-Coffeet Pink.jpg"
+    },
+    {
+        "nome": "Cheesecake",
+        "imagem": "anuncio7-Coffeet Pink.jpg"
+    },
+    {
+        "nome": "Cupcake",
+        "imagem": "anuncio8- Coffet Pink.jpg"
+    },
+    {
+        "nome": "Morango com creme",
+        "imagem": "anuncio9-Coffet Pink.jpg"
+    },
+    {
+        "nome": "Brownie",
+        "imagem": "anuncio10-Coffeet Pink.jpg"
+    },
+    {
+        "nome": "Torta de morango",
+        "imagem": "anuncio11-Coffeet Pink.jpg"
+    },
+    {
+        "nome": "Donuts",
+        "imagem": "anuncio12-Coffeet Pink.jpg"
+    },
+    {
+        "nome": "Pavê",
+        "imagem": "anuncio13-Coffeet Pink.jpg"
+    },
+    {
+        "nome": "Brigadeiro",
+        "imagem": "anuncio14-Coffeet Pink.jpg"
+    },
+    {
+        "nome": "Macaron",
+        "imagem": "anuncio15-Coffeet Pink.jpg"
+    }
+]

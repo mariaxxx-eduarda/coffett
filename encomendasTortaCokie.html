@@ -1,0 +1,449 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cokie</title>
+    <link rel="stylesheet" href="style.css">
+
+<style>
+
+
+/* PÁGINA DE COOKIES */
+
+.produtoCookies {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    max-width: 1250px;
+    width: 90%;
+    min-height: 600px;
+
+    margin: auto;
+    padding: 35px 20px;
+
+    background-color: #fff6f0;
+}
+
+/* IMAGEM */
+
+.imagemCookies {
+    width: 270px;
+    height: 402px;
+
+    background-color: #f0d8c4;
+    border-radius: 19px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+.imagemCookies img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* INFORMAÇÕES */
+
+.informacoesCookies {
+    flex: 1;
+    padding: 10px;
+}
+
+.encomendaLetra {
+    color: #a9504d;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.informacoesCookies > p {
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+/* SABORES E QUANTIDADE */
+
+.tituloSabores {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 45px;
+    margin-bottom: 20px;
+}
+
+.SaboresEncomendas {
+    color: #a9504d;
+    font-family: Georgia, serif;
+    font-size: 27px;
+}
+
+.areaQuantidade {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.areaQuantidade > span {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* CONTADOR */
+
+.contador {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #e9a09b;
+    border: 1px solid #bd7770;
+    border-radius: 20px;
+
+    overflow: hidden;
+    height: 27px;
+}
+
+.contador button {
+    background: none;
+    border: none;
+    color: #603d23;
+
+    width: 27px;
+    height: 27px;
+
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#quantidade {
+    font-size: 15px;
+    min-width: 22px;
+    text-align: center;
+}
+
+/* OPÇÕES DE SABORES */
+
+.opcoesSabores {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.opcao {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    height: 45px;
+}
+
+.opcao img {
+    width: 48px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.botaoSabor {
+    width: 140px;
+    height: 27px;
+
+    border: 1px solid #bd896d;
+    border-radius: 20px;
+
+    background-color: #d9b49a;
+    color: #805b42;
+
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botaoSabor.selecionado {
+    background-color: #a66a43;
+    color: #3e2518;
+    border-color: #a66a43;
+    font-weight: bold;
+}
+
+/* ÁREA DE COMPRA */
+
+.areaCompra {
+    background-color: #ffd6d6;
+
+    width: 230px;
+    height: 55px;
+
+    margin-top: 30px;
+    margin-left: 0;
+
+    padding: 8px 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 25px;
+
+    border-radius: 8px;
+}
+
+#preco {
+    color: #603d23;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* BOTÃO COMPRAR */
+
+.botaoEncomenda {
+    margin: 0;
+    padding: 0;
+}
+
+#comprar {
+    width: auto;
+    height: 32px;
+
+    margin-left: auto;
+
+    padding: 5px 15px;
+
+    background-color: #d8ae91;
+    color: #603d23;
+
+    border: 1px solid #a85d5d;
+    border-radius: 25px;
+
+    font-size: 14px;
+    font-family: Georgia, serif;
+
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+#comprar:hover {
+    background-color: #a66a43;
+    color: white;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 650px) {
+
+    .produtoCookies {
+        width: 100%;
+        min-height: auto;
+        gap: 15px;
+        padding: 25px 10px;
+    }
+
+    .imagemCookies {
+        width: 130px;
+        height: 210px;
+    }
+
+    .encomendaLetra {
+        font-size: 21px;
+    }
+
+    .informacoesCookies > p {
+        font-size: 13px;
+    }
+
+    .tituloSabores {
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 25px;
+    }
+
+    .SaboresEncomendas {
+        font-size: 21px;
+    }
+
+    .areaQuantidade > span {
+        font-size: 10px;
+    }
+
+    .botaoSabor {
+        width: 105px;
+        font-size: 12px;
+    }
+
+    .areaCompra {
+        width: 230px;
+    max-width: 100%;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .produtoCookies {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .imagemCookies {
+        width: 200px;
+        height: 250px;
+    }
+
+    .informacoesCookies {
+        width: 100%;
+    }
+
+}
+
+.decoracaoCookie {
+  position: relative;
+    right: 3%;
+    top: 190px;
+    width:320px;
+    z-index: 0;
+    pointer-events: none;
+     opacity: 0.5;
+}
+
+.decoracaoCookie img {
+    width: 100%;
+    height: auto;
+}
+
+body {
+    background-image: 
+        linear-gradient(rgba(255, 248, 238, 0.35), rgba(255, 248, 238, 0.35)),
+        url("img/imagem_fundo.jpg");
+
+    background-repeat: repeat;
+    background-size: 350px;
+    background-attachment: fixed;
+}
+
+
+</style>
+</head>
+
+<body>
+
+    <header class="headerMarrom">
+
+        <img src="img/Marrom.png" alt="Logo Coffeet" width="100" height="100">
+
+        <a href="index.html">Home</a>
+        <a href="Sobre.html">Sobre</a>
+        <a href="Cardapios.html">Cardápios</a>
+
+    </header>
+
+    <main class="produtoCookies">
+
+        <div class="imagemCookies">
+            <img src="img/encomendasTorta Cookies 1.png" alt="Cookies" >
+        </div>
+
+        <div class="informacoesCookies">
+
+            <h1 class="encomendaLetra">Torta Cookie</h1>
+
+            <p>Torta Cookie recheada com creme de Nutella.</p>
+
+            <div class="tituloSabores">
+
+                <h1 class="SaboresEncomendas">Sabores</h1>
+
+                <div class="areaQuantidade">
+
+                    <span>QUANTIDADE:</span>
+
+                    <div class="contador">
+
+                        <button type="button" id="diminuir">-</button>
+
+                        <span id="quantidade">7</span>
+
+                        <button type="button" id="aumentar">+</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="opcoesSabores">
+
+                <div class="opcao">
+                    <img src="img/chocolate.png" alt="Oreo">
+
+                    <button type="button" class="botaoSabor selecionado" data-sabor="Oreo">
+                        Chocolate
+                    </button>
+                </div>
+
+                <div class="opcao">
+                    <img src="img/doceLeite.png" alt="Chocolate">
+
+                    <button type="button" class="botaoSabor" data-sabor="Chocolate">
+                        Doce de Leite
+                    </button>
+                </div>
+
+                <div class="opcao">
+                    <img src="img/amendoim.png" alt="Tradicional" >
+
+                    <button type="button" class="botaoSabor" data-sabor="Tradicional">
+                        Amendoim
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="areaCompra">
+
+                <p id="preco">R$ 30,90</p>
+
+                <div class="botaoEncomenda">
+                    <button type="button" id="comprar">Comprar</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="decoracaoCookie">
+    <img src="img/imagem_cokieComCorpo.png" alt="Cookie decorativo">
+</div>
+        
+        
+    </main>
+
+    <footer class="footerMarrom">
+
+        <a href="https://www.facebook.com/?locale=pt_BR" class="facebookMarrom">
+            <img src="img/communication.png" alt="Facebook" width="70px">
+        </a>
+
+        <a href="https://www.instagram.com/" class="instagramMarrom">
+            <img src="img/instagram.png" alt="Instagram" width="70px">
+        </a>
+
+        <a href="https://www.tiktok.com/pt-BR/" class="tiktokMarrom">
+            <img src="img/tiktok.png" alt="TikTok" width="70px">
+        </a>
+
+        <img class="logoRosa" src="img/Marrom.png" width="50" alt="Logo Coffeet">
+
+    </footer>
+
+    <script src="encomendas.js"></script>
+
+</body>
+</html>
